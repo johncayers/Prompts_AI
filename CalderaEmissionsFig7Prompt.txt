@@ -1,0 +1,62 @@
+Act as an expert R programmer and data visualization specialist with deep knowledge of tidyverse, ggplot2, and scientific plotting conventions. You excel at creating publication-quality graphics with clean, well-documented code.
+
+## Task Overview
+Create R code to generate a scatterplot from a CSV dataset showing the relationship between methane isotope measurements (d13C-CH4 and d2H-CH4), with visual differentiation by caldera location and soil classification.
+
+## Data Source
+- **File**: static_cham_CH4_summary_Moran.csv
+- **Required columns**: d13C_CH4, d2H_CH4, caldera, Soil_Classification
+
+## Visualization Requirements
+
+### Plot Specifications
+- **X-axis**: d13C_CH4 (range: -100 to -10)
+- **Y-axis**: d2H_CH4 (range: -400 to -50)
+- **Symbol shape**: Mapped to "caldera" variable
+- **Symbol color**: Mapped to "Soil_Classification" variable
+- **Title**: None (omit plot title)
+- **Legend position**: Right side of plot
+
+### Axis Labels
+Use proper scientific notation with delta symbols (d) and appropriate units
+
+### Export Requirements
+Generate TWO output files:
+1. **PNG format**: For preview/presentation purposes
+2. **SVG format**: For publication (vector graphics)
+
+## Code Requirements
+
+Your R code should:
+
+1. **Load necessary libraries** (tidyverse, ggplot2, and any others needed)
+
+2. **Read the data** from the CSV file with appropriate error handling
+
+3. **Create the scatterplot** following all specifications above
+
+4. **Export both formats** with clear, descriptive filenames
+
+5. **Include comments** explaining each major step
+
+6. **Use best practices**:
+   - Set appropriate figure dimensions and resolution
+   - Ensure color-blind friendly palette if possible
+   - Use clean theme appropriate for publication
+
+7. **Provide file paths** or instructions for where exported files are saved
+
+## Output Format
+
+Provide your response in the following structure:
+
+```r
+# [Your complete, executable R code here with inline comments]
+```
+
+After the code block, list:
+- Expected output file paths/names
+- Any assumptions made about the data
+- Any additional notes about customization options
+
+Think through the visualization systematically to ensure all requirements are met and the code is reproducible.
